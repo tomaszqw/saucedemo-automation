@@ -1,0 +1,79 @@
+# ==================================================
+# Environment Variables & Secrets
+# ==================================================
+
+.env
+.env.*
+*.env
+auth.json
+secrets/
+
+# ==================================================
+# Playwright / Node.js / TypeScript
+# ==================================================
+
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+playwright/.auth/
+
+# Playwright traces
+trace.zip
+*-trace.zip
+
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==================================================
+# Maven / Java
+# ==================================================
+
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ==================================================
+# IDEs
+# ==================================================
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.metadata/
+bin/
+tmp/
+.tmp/
+.classpath
+.project
+.settings/
+
+# ==================================================
+# OS generated files
+# ==================================================
+
+.DS_Store
+Thumbs.db
+
+# ==================================================
+# Logs, Drivers & Local Runtime Artifacts
+# ==================================================
+
+*.log
+drivers/
